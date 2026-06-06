@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "start-expo-mobile",
+			"type": "shell",
+			"command": "npm run start -- --clear --port 8081",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build",
+			"options": {
+				"cwd": "${workspaceFolder}/mobile",
+				"env": {
+					"EXPO_PUBLIC_API_URL": "http://<TU_IP_LOCAL>:4000"
+				}
+			}
+		}
+	]
+}

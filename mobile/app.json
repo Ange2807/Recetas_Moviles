@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Recipe Haven",
+    "slug": "recipe-haven",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Recipe Haven necesita acceder a tu galería para seleccionar imágenes de recetas.",
+        "NSCameraUsageDescription": "Recipe Haven necesita acceder a la cámara para tomar fotos de recetas al vuelo."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7b1113"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

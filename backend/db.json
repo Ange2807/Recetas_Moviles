@@ -1,0 +1,303 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Adrián Valenzuela Martín",
+      "email": "adrian.v@recipehaven.com",
+      "password": "12345678",
+      "bio": "Apasionado por la cocina mediterránea de autor y la organización de bibliotecas culinarias digitales.",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "createdAt": "2026-05-29T00:00:00.000Z"
+    },
+    {
+      "id": "user-1780114906081-917",
+      "name": "Ange",
+      "email": "ange@test.com",
+      "password": "12345678",
+      "bio": "Hola soy ange y me gusta cocinar\nHolá\nAaaaaa",
+      "avatarUrl": "",
+      "createdAt": "2026-05-30T04:21:46.081Z"
+    },
+    {
+      "id": "user-1780749448003-507",
+      "name": "Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa  Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa  aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "password": "Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa  Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa Aaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bio": "",
+      "avatarUrl": "",
+      "createdAt": "2026-06-06T12:37:28.003Z"
+    },
+    {
+      "id": "user-1780749507723-908",
+      "name": "Saraí Ester Rincón Castillo",
+      "email": "sarai@gmail.com",
+      "password": "87654321",
+      "bio": "Mimimimimimimi",
+      "avatarUrl": "",
+      "createdAt": "2026-06-06T12:38:27.723Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group-1",
+      "name": "Platos Principales",
+      "description": "Recetas para almuerzos y cenas principales.",
+      "ownerId": "user-1",
+      "createdAt": "2026-05-29T00:00:00.000Z",
+      "recipeIds": []
+    },
+    {
+      "id": "group-2",
+      "name": "Comida Saludable",
+      "description": "Opciones ligeras y equilibradas.",
+      "ownerId": "user-1",
+      "createdAt": "2026-05-29T00:00:00.000Z",
+      "recipeIds": []
+    },
+    {
+      "id": "group-1780115865106-700",
+      "name": "Jsjsjssj",
+      "description": "Hsjsjs",
+      "ownerId": "user-1780114906081-917",
+      "createdAt": "2026-05-30T04:37:45.106Z",
+      "recipeIds": []
+    },
+    {
+      "id": "group-1780750060183-261",
+      "name": "postres baratos",
+      "description": "Para la gente pobre como yo",
+      "ownerId": "user-1780749507723-908",
+      "createdAt": "2026-06-06T12:47:40.183Z",
+      "recipeIds": []
+    },
+    {
+      "id": "group-1780751166165-82",
+      "name": "Comida Venezolana",
+      "description": "Skskannsbsbsvzvsbvs",
+      "ownerId": "user-1780749507723-908",
+      "createdAt": "2026-06-06T13:06:06.165Z",
+      "recipeIds": []
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe-1",
+      "title": "Salmón Glaseado con Miel",
+      "description": "Una receta sofisticada pero sencilla que resalta el sabor natural del salmón fresco con un toque dulce y ahumado.",
+      "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80",
+      "ownerId": "user-1",
+      "scope": "general",
+      "groupIds": [
+        "group-1",
+        "group-2"
+      ],
+      "ingredients": [
+        {
+          "id": "ing-1",
+          "name": "2 filetes de salmón fresco",
+          "amount": "200 g c/u"
+        },
+        {
+          "id": "ing-2",
+          "name": "3 cucharadas de miel de abeja",
+          "amount": "3 cdas"
+        },
+        {
+          "id": "ing-3",
+          "name": "2 cucharadas de salsa de soja",
+          "amount": "2 cdas"
+        },
+        {
+          "id": "ing-4",
+          "name": "1 diente de ajo picado finamente",
+          "amount": "1 diente"
+        },
+        {
+          "id": "ing-5",
+          "name": "Sal y pimienta negra al gusto",
+          "amount": "al gusto"
+        },
+        {
+          "id": "ing-6",
+          "name": "Limón para decorar",
+          "amount": "1 unidad"
+        }
+      ],
+      "steps": [
+        "Mezcla la miel, la salsa de soja y el ajo hasta obtener un glaseado homogéneo.",
+        "Sella los filetes de salmón en una sartén caliente con un poco de aceite.",
+        "Vierte el glaseado y cocina hasta que la salsa espese y caramelice el pescado.",
+        "Sirve inmediatamente con rodajas de limón y el acompañamiento que prefieras."
+      ],
+      "createdAt": "2026-05-29T00:00:00.000Z"
+    },
+    {
+      "id": "recipe-2",
+      "title": "Risotto de Setas",
+      "description": "Crema, textura y profundidad de sabor en un plato elegante y fácil de preparar.",
+      "imageUrl": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=1200&q=80",
+      "ownerId": "user-1",
+      "scope": "personal",
+      "groupIds": [
+        "group-1"
+      ],
+      "ingredients": [
+        {
+          "id": "ing-7",
+          "name": "Arroz arborio",
+          "amount": "300 g"
+        },
+        {
+          "id": "ing-8",
+          "name": "Setas variadas",
+          "amount": "250 g"
+        },
+        {
+          "id": "ing-9",
+          "name": "Caldo caliente",
+          "amount": "1 l"
+        }
+      ],
+      "steps": [
+        "Sofríe las setas y el arroz en una olla amplia.",
+        "Agrega el caldo poco a poco removiendo constantemente.",
+        "Termina con mantequilla y queso rallado antes de servir."
+      ],
+      "createdAt": "2026-05-29T00:00:00.000Z"
+    },
+    {
+      "id": "recipe-1780115045938-296",
+      "title": "Arroz",
+      "description": "Arroz",
+      "imageUrl": "",
+      "ownerId": "user-1780114906081-917",
+      "scope": "personal",
+      "groupIds": [],
+      "ingredients": [
+        {
+          "name": "Arroz",
+          "amount": "30g"
+        },
+        {
+          "name": "Agua",
+          "amount": "60ml"
+        },
+        {
+          "name": "Pisca de sal",
+          "amount": "1g"
+        }
+      ],
+      "steps": [
+        "Hacer arroz "
+      ],
+      "createdAt": "2026-05-30T04:24:05.938Z"
+    },
+    {
+      "id": "recipe-1780115046126-908",
+      "title": "Arroz",
+      "description": "Arroz",
+      "imageUrl": "",
+      "ownerId": "user-1780114906081-917",
+      "scope": "personal",
+      "groupIds": [],
+      "ingredients": [
+        {
+          "name": "Arroz",
+          "amount": "30g"
+        },
+        {
+          "name": "Agua",
+          "amount": "60ml"
+        },
+        {
+          "name": "Pisca de sal",
+          "amount": "1g"
+        }
+      ],
+      "steps": [
+        "Hacer arroz "
+      ],
+      "createdAt": "2026-05-30T04:24:06.126Z"
+    },
+    {
+      "id": "recipe-1780749885570-618",
+      "title": "Alfajores",
+      "description": "",
+      "imageUrl": "",
+      "ownerId": "user-1780749507723-908",
+      "scope": "personal",
+      "groupIds": [],
+      "ingredients": [
+        {
+          "name": "Azúcar ",
+          "amount": "400g"
+        }
+      ],
+      "steps": [
+        "\nKdksnsnana\n\n"
+      ],
+      "createdAt": "2026-06-06T12:44:45.570Z"
+    },
+    {
+      "id": "recipe-1780749952691-178",
+      "title": "Nsjkakajsbsbsbb",
+      "description": "Heonsbo",
+      "imageUrl": "",
+      "ownerId": "user-1780749507723-908",
+      "scope": "general",
+      "groupIds": [],
+      "ingredients": [],
+      "steps": [],
+      "createdAt": "2026-06-06T12:45:52.691Z"
+    },
+    {
+      "id": "recipe-1780752440053-2",
+      "title": "Agua con azúcar",
+      "description": "Snksnsnsbsb",
+      "imageUrl": "https://share.google/images/0KCnUBhkLE9BIZsxK",
+      "ownerId": "user-1780749507723-908",
+      "scope": "general",
+      "groupIds": [
+        "group-1780750060183-261"
+      ],
+      "ingredients": [
+        {
+          "name": "Azúcar ",
+          "amount": "200",
+          "unit": "g"
+        },
+        {
+          "name": "Agua ",
+          "amount": "2",
+          "unit": "l"
+        }
+      ],
+      "steps": [
+        "nsns s s "
+      ],
+      "createdAt": "2026-06-06T13:27:20.054Z"
+    },
+    {
+      "id": "recipe-1780753144464-736",
+      "title": "Snnsndjd",
+      "description": "0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789",
+      "imageUrl": "",
+      "ownerId": "user-1780114906081-917",
+      "scope": "general",
+      "groupIds": [],
+      "ingredients": [
+        {
+          "name": "Nsndjdkdk",
+          "amount": "9479",
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789",
+        "0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789",
+        "0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789"
+      ],
+      "createdAt": "2026-06-06T13:39:04.464Z"
+    }
+  ]
+}
